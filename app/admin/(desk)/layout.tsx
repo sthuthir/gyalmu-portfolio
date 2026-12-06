@@ -31,7 +31,7 @@ export default async function DeskLayout({ children }: { children: React.ReactNo
       {mode === "readonly" && (
         <p className="banner warn">
           Saving is off: this site has no storage yet. In Vercel, open the project → Storage → Create → Blob, connect it
-          to this project, then redeploy.
+          to this project (Production and Preview), then redeploy.
         </p>
       )}
       <main className="admin-main">{children}</main>

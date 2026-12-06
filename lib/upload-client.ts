@@ -1,6 +1,6 @@
 "use client";
 
-import { upload } from "@vercel/blob/client";
+import { uploadPresigned } from "@vercel/blob/client";
 import type { StorageMode } from "./content";
 import type { Media } from "./types";
 
@@ -74,7 +74,7 @@ export async function uploadFile(
 
   let url: string;
   if (mode === "blob") {
-    const res = await upload(`uploads/${safeName(file.name)}`, file, {
+    const res = await uploadPresigned(`uploads/${safeName(file.name)}`, file, {
       access: "public",
       handleUploadUrl: "/api/admin/blob-upload",
       multipart: file.size > 20 * 1024 * 1024,

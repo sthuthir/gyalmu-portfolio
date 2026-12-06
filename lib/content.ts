@@ -8,7 +8,8 @@ import type { Content, Media, Project, Settings } from "./types";
 
 /**
  * Where content lives:
- * - "blob":     Vercel Blob (BLOB_READ_WRITE_TOKEN is set). Used on Vercel.
+ * - "blob":     Vercel Blob. Connected stores set BLOB_STORE_ID (Vercel signs in with OIDC);
+ *               older ones set BLOB_READ_WRITE_TOKEN. Either works.
  * - "local":    content/content.json + public/uploads/ on this computer.
  * - "readonly": deployed without a Blob store. The site shows the bundled
  *               content/content.json, and the admin can't save.
@@ -16,7 +17,7 @@ import type { Content, Media, Project, Settings } from "./types";
 export type StorageMode = "blob" | "local" | "readonly";
 
 export function storageMode(): StorageMode {
-  if (process.env.BLOB_READ_WRITE_TOKEN) return "blob";
+  if (process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID) return "blob";
   if (process.env.VERCEL) return "readonly";
   return "local";
 }

@@ -32,7 +32,8 @@ Very large JPG/PNG/WebP files are resized to 3200px and converted to WebP in the
 
 1. Push this repo to GitHub, then in Vercel: **Add New → Project → import the repo** (framework: Next.js, no settings to change).
 2. **Settings → Environment Variables**: add `ADMIN_PASSWORD` (a real password).
-3. **Storage → Create → Blob**, then connect it to this project. This adds `BLOB_READ_WRITE_TOKEN` automatically.
+3. **Storage → Create → Blob** (public access), then connect it to this project for Production and Preview.
+   This adds `BLOB_STORE_ID` (or `BLOB_READ_WRITE_TOKEN` on older stores) automatically.
 4. **Deployments → Redeploy** so the new variables are picked up.
 5. Open `https://<your-site>/admin` and start uploading.
 
