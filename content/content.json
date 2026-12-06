@@ -1,0 +1,73 @@
+{
+  "settings": {
+    "heroLine1": "hi, i'm gyalmu,",
+    "heroLine2": "a brand designer.",
+    "heroSub": "(picking every fig off the tree, one by one)",
+    "heroPhoto": null,
+    "email": "hello@example.com",
+    "aboutPhoto": null,
+    "aboutCaption": "me, thinking about figs",
+    "bio": "i'm a person with many interests. like the fig tree in sylvia plath's *the bell jar*, i want to pick every fig and see where each one leads me. the analogy is a little sad, i know. so my plan is simple: i will ~(at least try)~ not to let my figs rot.",
+    "facts": [
+      { "label": "name", "value": "gyalmu sherpa" },
+      { "label": "does", "value": "brand design" },
+      { "label": "based in", "value": "[ city ]" },
+      { "label": "loves", "value": "digicams & yarn" },
+      { "label": "currently", "value": "picking figs" }
+    ],
+    "playlist": {
+      "heading": "songs to know me by",
+      "url": "https://open.spotify.com/",
+      "code": null,
+      "songs": [
+        { "title": "song title", "artist": "artist" },
+        { "title": "song title", "artist": "artist" },
+        { "title": "song title", "artist": "artist" }
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "p1", "slug": "project-one", "title": "project one", "published": true,
+      "discLabel": "no.1", "discColor": "#A8B09A", "discTextColor": "#F7F5EF", "discArt": null,
+      "category": "brand identity", "year": "2023", "client": "[ client name ]", "role": "brand designer",
+      "description": "a short line about the project goes here. what the brand needed, and the little idea that made it click.",
+      "cover": null, "gallery": []
+    },
+    {
+      "id": "p2", "slug": "project-two", "title": "project two", "published": true,
+      "discLabel": "no.2", "discColor": "#F1EBB4", "discTextColor": "#1C1B19", "discArt": null,
+      "category": "packaging", "year": "2024", "client": "[ client name ]", "role": "brand designer",
+      "description": "a short line about the project goes here. what the brand needed, and the little idea that made it click.",
+      "cover": null, "gallery": []
+    },
+    {
+      "id": "p3", "slug": "project-three", "title": "project three", "published": true,
+      "discLabel": "no.3", "discColor": "#5E3D52", "discTextColor": "#F1EBB4", "discArt": null,
+      "category": "brand identity", "year": "2025", "client": "[ client name ]", "role": "brand designer",
+      "description": "a short line about the project goes here. what the brand needed, and the little idea that made it click.",
+      "cover": null, "gallery": []
+    },
+    {
+      "id": "p4", "slug": "project-four", "title": "project four", "published": true,
+      "discLabel": "no.4", "discColor": "#FFFFFF", "discTextColor": "#B5342B", "discArt": null,
+      "category": "posters", "year": "2025", "client": "[ client name ]", "role": "brand designer",
+      "description": "a short line about the project goes here. what the brand needed, and the little idea that made it click.",
+      "cover": null, "gallery": []
+    },
+    {
+      "id": "p5", "slug": "project-five", "title": "project five", "published": true,
+      "discLabel": "no.5", "discColor": "#3A3835", "discTextColor": "#F1EBB4", "discArt": null,
+      "category": "social", "year": "2026", "client": "[ client name ]", "role": "brand designer",
+      "description": "a short line about the project goes here. what the brand needed, and the little idea that made it click.",
+      "cover": null, "gallery": []
+    },
+    {
+      "id": "p6", "slug": "project-six", "title": "project six", "published": true,
+      "discLabel": "no.6", "discColor": "#B5342B", "discTextColor": "#F7F5EF", "discArt": null,
+      "category": "merch", "year": "2026", "client": "[ client name ]", "role": "brand designer",
+      "description": "a short line about the project goes here. what the brand needed, and the little idea that made it click.",
+      "cover": null, "gallery": []
+    }
+  ]
+}
